@@ -1,0 +1,5 @@
+# Live sites that reject GitHub runners (checked by hand 2026-11-26).
+# Cloudflare 520 for datacenter IPs:
+^https://chainstack\.com/
+# Valid certificate, but the server omits the intermediate, which lychee rejects:
+^https://ownbit\.io/
