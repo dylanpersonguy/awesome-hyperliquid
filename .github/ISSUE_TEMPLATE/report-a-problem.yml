@@ -1,0 +1,29 @@
+name: Report a problem
+description: A dead link, a shut-down project, a wrong description, or a phishing or scam link.
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Phishing, scam or impersonation
+        - Dead link
+        - Project shut down or archived
+        - Wrong or outdated description
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: The name or link as it appears in the list.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you found, with a link if you have one.
