@@ -75,6 +75,7 @@ Third-party front ends that place orders on Hyperliquid's order book. Most earn 
 
 ### Web Frontends
 
+- [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label terminal: launch a branded front end with your own domain and builder fee.
 - [Axiom](https://axiom.trade) - Multichain trading terminal whose perps tab routes orders to Hyperliquid.
 - [Hyperdash](https://hyperdash.com) - Trading terminal and analytics platform with trader cohorts, copy trading and an API.
 - [Insilico Terminal](https://insilicoterminal.com) - Free order and execution management terminal for active traders.
@@ -98,7 +99,6 @@ Third-party front ends that place orders on Hyperliquid's order book. Most earn 
 - [Sushi Perps](https://www.sushi.com/perps) - Sushi's perps page, executed on Hyperliquid order books.
 - [HypurrTrade](https://hypurrtrade.live) - Execution tools with order-book-based entries, profit ladders and trailing stops.
 - [Perpex](https://perpex.co) - Self-custodial web and mobile app with HIP-3 markets, wallet analysis and copy trading.
-- [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label terminal: launch a branded front end with your own domain and builder fee.
 
 ### Mobile Apps
 
@@ -160,8 +160,8 @@ Connect trading platforms and alerts that traders already use to a Hyperliquid a
 
 ### MetaTrader
 
-- [Gold-i MatrixNET](https://www.gold-i.com/hyperliquid-node-hosting) - Institutional FIX bridge that streams Hyperliquid liquidity into MT5 and broker platforms.
 - [HYPR Bridge](https://app.hypr.markets/mt5-hyperliquid-bridge) - MetaTrader 5 Expert Advisor and server bridge that trade a Hyperliquid account through a trade-only key.
+- [Gold-i MatrixNET](https://www.gold-i.com/hyperliquid-node-hosting) - Institutional FIX bridge that streams Hyperliquid liquidity into MT5 and broker platforms.
 
 ## HIP-3 Markets
 
@@ -176,6 +176,7 @@ Builder-deployed perpetual markets (HIP-3): stocks, indices, commodities and mor
 
 ### Explorers and Trackers
 
+- [Hypr Markets market pages](https://app.hypr.markets/markets) - Funding history, leverage, fees and 30-day volume for busy crypto and HIP-3 perps.
 - [HypurrScan HIP-3](https://hypurrscan.io/hip3) - Explorer page for HIP-3 dexes and markets, with a perp-deploy tool.
 - [ASXN HIP-3](https://hyperscreener.asxn.xyz/hip3markets/overview) - HIP-3 overview with volume, open interest and per-market analytics.
 - [Allium HIP-3](https://hyperliquid.allium.so/hip3) - HIP-3 dashboard on Allium's free Hyperliquid data portal.
@@ -183,7 +184,6 @@ Builder-deployed perpetual markets (HIP-3): stocks, indices, commodities and mor
 - [Hype Funding](https://hypefunding.app) - Funding-rate dashboard for main and HIP-3 perps, with history and price context.
 - [AlphaYou stocks](https://alphayou.net/hyperliquid/stocks) - Stock perps with funding and the positions tracked traders hold.
 - [The Block Data](https://www.theblock.co/data/hyperliquid) - Charts on volume and open interest, including HIP-3 open interest by dex.
-- [Hypr Markets market pages](https://app.hypr.markets/markets) - Funding history, leverage, fees and 30-day volume for busy crypto and HIP-3 perps.
 
 ### Docs and Guides
 
@@ -338,6 +338,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 
 ### MCP Servers
 
+- [Hypr Markets MCP](https://app.hypr.markets/mcp) - Remote MCP server that builds and publishes a white-label terminal; it has no trading tools.
 - [perp-cli](https://github.com/hypurrquant/perp-cli) - Multi-venue perps CLI with a stdio MCP server that can trade, bridge and run bots.
 - [pathiel](https://github.com/Julian-dev28/pathiel) - Claude Code plugin and stdio MCP servers: research without a key, bracket orders with an API wallet.
 - [hyperliquid-mcp-server (caiovicentino)](https://github.com/caiovicentino/hyperliquid-mcp-server) - Python MCP server for trading and account data, with Portuguese docs; needs a private key.
@@ -363,7 +364,6 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [mcp-pear](https://github.com/MarvelNwachukwu/mcp-pear) - Unofficial MCP for Pear Protocol pair trades; write tools are opt-in and keys stay with Pear.
 - [paper-exchange](https://github.com/nirholas/paper-exchange) - Paper-trading MCP exchange for agents using live prices: perps, stops and liquidation, no wallet.
 - [Hyperliquid WhaleAlert MCP](https://github.com/kukapay/hyperliquid-whalealert-mcp) - Read-only MCP that lists positions over $1M notional, using a CoinGlass API key.
-- [Hypr Markets MCP](https://app.hypr.markets/mcp) - Remote MCP server that builds and publishes a white-label terminal; it has no trading tools.
 
 ### AI Agents and Frameworks
 
@@ -494,12 +494,12 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 
 ### Calculators and Widgets
 
+- [Hypr Markets calculators](https://app.hypr.markets/tools) - Liquidation price, fee and funding calculators based on the formulas in the official docs.
+- [Hypr Markets funding widget](https://app.hypr.markets/tools/hyperliquid-funding-widget) - Free embeddable widget that shows live funding rates for up to 12 markets.
 - [Otomato liquidation calculator](https://otomato.xyz/tools/hyperliquid-liquidation-calculator) - Liquidation price calculator using Hyperliquid's margin rules, cross or isolated.
 - [TradingView](https://www.tradingview.com/chart/?symbol=HYPERLIQUID:BTCUSDC.P) - Charts and alerts on native Hyperliquid perp and spot feeds under the HYPERLIQUID prefix.
 - [Hyperliquid for Raycast](https://www.raycast.com/Insuline/hyperliquid) - Raycast extension for perp prices, charts, wallet PnL and liquidation prices on macOS.
 - [HyperEVM Big Block Toggle](https://hyperevmblocktoggle.xyz) - Web UI to switch an address between HyperEVM small and big blocks for large deployments.
-- [Hypr Markets calculators](https://app.hypr.markets/tools) - Liquidation price, fee and funding calculators based on the formulas in the official docs.
-- [Hypr Markets funding widget](https://app.hypr.markets/tools/hyperliquid-funding-widget) - Free embeddable widget that shows live funding rates for up to 12 markets.
 
 ## SDKs and Libraries
 
@@ -917,4 +917,4 @@ Contributions are welcome. Read the [contribution guidelines](contributing.md) f
 
 Found a dead link, a project that shut down or a phishing link? [Open an issue](https://github.com/dylanpersonguy/awesome-hyperliquid/issues/new/choose).
 
-Disclosure: the maintainer builds [Hypr Markets](https://app.hypr.markets), which has a few entries in this list. They follow the same rules as every other entry.
+Disclosure: the maintainer builds [Hypr Markets](https://app.hypr.markets), which has a few entries in this list. They are listed first in their sections.
