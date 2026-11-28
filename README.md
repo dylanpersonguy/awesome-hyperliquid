@@ -915,6 +915,6 @@ Lending, liquid staking, DEXs, yield and stablecoins on HyperEVM and HyperCore. 
 
 Contributions are welcome. Read the [contribution guidelines](contributing.md) first: one project per pull request, a neutral description and no referral links.
 
-Found a dead link, a project that shut down or a phishing link? [Open an issue](https://github.com/dylanpersonguy/awesome-hyperliquid/issues/new/choose).
+Found a dead link, a project that shut down or a phishing link? [Open an issue](https://github.com/hypr-markets/awesome-hyperliquid/issues/new/choose).
 
 Disclosure: the maintainer builds [Hypr Markets](https://app.hypr.markets), which has a few entries in this list. They are listed first in their sections.

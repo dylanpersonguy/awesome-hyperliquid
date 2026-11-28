@@ -10,6 +10,6 @@
 
 **Do you build or work on this project?** <!-- yes / no -->
 
-- [ ] I read the [contribution guidelines](https://github.com/dylanpersonguy/awesome-hyperliquid/blob/main/contributing.md).
+- [ ] I read the [contribution guidelines](https://github.com/hypr-markets/awesome-hyperliquid/blob/main/contributing.md).
 - [ ] The link has no referral or tracking parameters.
 - [ ] The description is neutral, about 15 words or fewer, and ends with a period.
