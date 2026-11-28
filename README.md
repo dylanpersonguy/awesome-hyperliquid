@@ -110,7 +110,6 @@ Third-party front ends that place orders on Hyperliquid's order book. Most earn 
 - [Infinex](https://infinex.xyz) - Passkey-wallet crypto app with perps and spot routed to Hyperliquid.
 - [Mass](https://mass.money) - Single app for perps, crypto, stocks and prediction markets.
 - [Tria](https://app.tria.so) - Self-custody wallet for trading, yield and card spending, with perps.
-- [Lootbase (Stack)](https://lootbase.com) - Mobile app for perps and spot with card and Apple Pay onboarding.
 
 ### Telegram Bots
 
@@ -184,6 +183,8 @@ Builder-deployed perpetual markets (HIP-3): stocks, indices, commodities and mor
 - [Hype Funding](https://hypefunding.app) - Funding-rate dashboard for main and HIP-3 perps, with history and price context.
 - [AlphaYou stocks](https://alphayou.net/hyperliquid/stocks) - Stock perps with funding and the positions tracked traders hold.
 - [The Block Data](https://www.theblock.co/data/hyperliquid) - Charts on volume and open interest, including HIP-3 open interest by dex.
+- [Hyperliquid Guide HIP-3 registry](https://hyperliquidguide.com/markets/hip-3) - Registry of live HIP-3 markets by builder, with volume, open interest, funding and status.
+- [Hyperliquid Guide earnings calendar](https://hyperliquidguide.com/markets/earnings) - Earnings dates for US stocks with Hyperliquid perps, with past perp moves around each report.
 
 ### Docs and Guides
 
@@ -329,7 +330,6 @@ Run bots from an API wallet, which can trade but cannot withdraw, never from you
 
 ### Vault Managers and Tokenized Vaults
 
-- [Hyperwave](https://hyperwavefi.xyz/) - Automated HYPE and USD yield vaults, including hwHLP, a liquid token tracking HLP.
 - [Growi Finance](https://growi.fi/) - Quant manager behind the Growi HF vault, running mean-reversion strategies across perps.
 
 ## AI and MCP
@@ -364,6 +364,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [mcp-pear](https://github.com/MarvelNwachukwu/mcp-pear) - Unofficial MCP for Pear Protocol pair trades; write tools are opt-in and keys stay with Pear.
 - [paper-exchange](https://github.com/nirholas/paper-exchange) - Paper-trading MCP exchange for agents using live prices: perps, stops and liquidation, no wallet.
 - [Hyperliquid WhaleAlert MCP](https://github.com/kukapay/hyperliquid-whalealert-mcp) - Read-only MCP that lists positions over $1M notional, using a CoinGlass API key.
+- [Hyperliquid Guide MCP](https://hyperliquidguide.com/guides/trading/hyperliquid-mcp-server) - Read-only-by-default MCP server with capped, testnet-first order tools; sets the site's referral code.
 
 ### AI Agents and Frameworks
 
@@ -410,7 +411,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 
 - [Hyperliquid Explorer](https://app.hyperliquid.xyz/explorer) - Official HyperCore explorer for blocks, transactions and addresses.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with pages for HIP-1 auctions, HIP-3 dexs, builders, TWAPs and staking.
-- [Flowscan](https://www.flowscan.xyz) - Real-time HyperCore explorer for transactions, addresses and order activity.
+- [Hydromancer Explorer](https://hydromancer.xyz/explorer) - HyperCore explorer from Hydromancer; flowscan.xyz now redirects here.
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family block explorer for HyperEVM.
 - [Hyperscan](https://hyperscan.com) - HyperEVM explorer covering blocks, tokens, CoreWriter actions and Core-EVM transfers.
 - [Hyperliquid testnet explorer](https://app.hyperliquid-testnet.xyz/explorer) - Official explorer for the Hyperliquid testnet.
@@ -500,6 +501,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [TradingView](https://www.tradingview.com/chart/?symbol=HYPERLIQUID:BTCUSDC.P) - Charts and alerts on native Hyperliquid perp and spot feeds under the HYPERLIQUID prefix.
 - [Hyperliquid for Raycast](https://www.raycast.com/Insuline/hyperliquid) - Raycast extension for perp prices, charts, wallet PnL and liquidation prices on macOS.
 - [HyperEVM Big Block Toggle](https://hyperevmblocktoggle.xyz) - Web UI to switch an address between HyperEVM small and big blocks for large deployments.
+- [HyperLens](https://hyperliquidguide.com/hyperlens) - Free read-only Chrome extension for cross-venue funding, position carry and alerts.
 
 ## SDKs and Libraries
 
@@ -711,7 +713,6 @@ Lending, liquid staking, DEXs, yield and stablecoins on HyperEVM and HyperCore. 
 
 - [USDC](https://www.circle.com/usdc) - Circle's native USDC, the main collateral asset on HyperCore and native on HyperEVM.
 - [USDT0](https://usdt0.to) - Omnichain Tether (LayerZero OFT) available on HyperEVM and HyperCore.
-- [USDH](https://nativemarkets.com) - Hyperliquid-native dollar stablecoin issued by Native Markets with reserves via Bridge.
 - [USDhl](https://usdhl.xyz) - Treasury-backed stablecoin on HyperCore and HyperEVM, linked to Felix.
 - [Ethena USDe](https://www.ethena.fi) - Synthetic dollar bridged to HyperEVM, used as collateral in lending markets.
 - [Delpho USDV](https://www.delpho.xyz) - Stablecoin minted at 0% borrow rate against HYPE, with funding-based staking yield.
@@ -857,6 +858,7 @@ Lending, liquid staking, DEXs, yield and stablecoins on HyperEVM and HyperCore. 
 - [Hyperliquid Community Wiki](https://hyperliquid-co.gitbook.io/wiki) - Unofficial wiki on architecture, HIPs, ecosystem projects and user and builder guides.
 - [HypurrCo Learn](https://www.hypurr.co/learn) - Reading list of official docs, press profiles and talks, kept by HypurrCollective.
 - [hyperliquid-docs (mirror)](https://github.com/dzmbs/hyperliquid-docs) - Markdown mirror of the official docs, synced every three hours for AI coding tools.
+- [Hyperliquid Guide](https://hyperliquidguide.com) - Unofficial guide to trading, fees, HIP-3 and the ecosystem, with market pages and free tools.
 
 ### Developer Tutorials
 
